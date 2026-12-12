@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 人脸库、抓拍图（含个人生物特征，不入库）
+pc/monitor_project/face_record.db
+pc/monitor_project/image/
+*.db
+
+# 模型权重（体积大，见 pc/monitor_project/models/README.md）
+pc/monitor_project/models/*.onnx
+
+# 固件构建产物
+firmware/**/build/
+firmware/**/managed_components/
+firmware/**/sdkconfig
+firmware/**/sdkconfig.old
+firmware/**/*.bin
+firmware/**/*.elf
+firmware/**/*.map
+firmware/**/build_log.txt
+firmware/**/flash_log.txt
+firmware/**/*.pio/
+
+# WiFi 凭据
+firmware/**/main/wifi_credentials.h
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+# 上位机依赖（Python 3.9+）
+PyQt5>=5.15
+opencv-python>=4.8
+numpy>=1.23
+paho-mqtt>=2.0

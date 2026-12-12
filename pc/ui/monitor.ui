@@ -1,0 +1,467 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>811</width>
+    <height>591</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout_3">
+   <item>
+    <layout class="QVBoxLayout" name="verticalLayout_2" stretch="1,8,1,1">
+     <item>
+      <widget class="QLabel" name="label">
+       <property name="font">
+        <font>
+         <pointsize>15</pointsize>
+         <weight>75</weight>
+         <bold>true</bold>
+        </font>
+       </property>
+       <property name="text">
+        <string>人脸识别系统</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <layout class="QHBoxLayout" name="horizontalLayout_4" stretch="0,0">
+       <item>
+        <widget class="QLabel" name="label_video">
+         <property name="sizePolicy">
+          <sizepolicy hsizetype="Ignored" vsizetype="Ignored">
+           <horstretch>0</horstretch>
+           <verstretch>0</verstretch>
+          </sizepolicy>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>400</width>
+           <height>300</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">#label_video{
+	background-color:rgb(0, 0, 0)
+}</string>
+         </property>
+         <property name="text">
+          <string/>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <layout class="QVBoxLayout" name="verticalLayout" stretch="1,3">
+         <item>
+          <widget class="QGroupBox" name="groupBox_2">
+           <property name="minimumSize">
+            <size>
+             <width>239</width>
+             <height>103</height>
+            </size>
+           </property>
+           <property name="title">
+            <string>识别结果</string>
+           </property>
+           <widget class="QTextEdit" name="textEdit_2">
+            <property name="geometry">
+             <rect>
+              <x>10</x>
+              <y>20</y>
+              <width>201</width>
+              <height>81</height>
+             </rect>
+            </property>
+           </widget>
+          </widget>
+         </item>
+         <item>
+          <widget class="QGroupBox" name="groupBox3">
+           <property name="minimumSize">
+            <size>
+             <width>239</width>
+             <height>297</height>
+            </size>
+           </property>
+           <property name="maximumSize">
+            <size>
+             <width>239</width>
+             <height>309</height>
+            </size>
+           </property>
+           <property name="title">
+            <string>人脸库管理</string>
+           </property>
+           <widget class="QLabel" name="label4">
+            <property name="geometry">
+             <rect>
+              <x>10</x>
+              <y>20</y>
+              <width>191</width>
+              <height>21</height>
+             </rect>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">#label4{
+	background-color:rgb(202, 202, 202);
+	color:rgb(255, 255, 255)
+}</string>
+            </property>
+            <property name="text">
+             <string/>
+            </property>
+           </widget>
+           <widget class="QPushButton" name="btn6">
+            <property name="geometry">
+             <rect>
+              <x>10</x>
+              <y>50</y>
+              <width>191</width>
+              <height>28</height>
+             </rect>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">#btn6{
+	background-color:rgb(221, 147, 0);
+	border:5px;
+	border-radius:6px
+}
+#btn6:hover{
+	background-color:rgb(193, 129, 0)
+}</string>
+            </property>
+            <property name="text">
+             <string>从图片录入</string>
+            </property>
+           </widget>
+           <widget class="QPushButton" name="btn7">
+            <property name="geometry">
+             <rect>
+              <x>10</x>
+              <y>80</y>
+              <width>191</width>
+              <height>28</height>
+             </rect>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">#btn7{
+	background-color:rgb(85, 255, 127);
+	border:5px;
+	border-radius:6px
+}
+#btn7:hover{
+	background-color:rgb(59, 176, 86)
+}</string>
+            </property>
+            <property name="text">
+             <string>抓拍录入</string>
+            </property>
+           </widget>
+           <widget class="QTextEdit" name="textEdit3">
+            <property name="geometry">
+             <rect>
+              <x>10</x>
+              <y>120</y>
+              <width>191</width>
+              <height>111</height>
+             </rect>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">#textEdit3{
+	background-color:rgb(202, 202, 202);
+	color:rgb(255, 255, 255)
+}</string>
+            </property>
+           </widget>
+           <widget class="QPushButton" name="btn8">
+            <property name="geometry">
+             <rect>
+              <x>10</x>
+              <y>240</y>
+              <width>93</width>
+              <height>28</height>
+             </rect>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">#btn8{
+	background-color:rgb(255, 170, 255);
+	border:5px;
+	border-radius:6px
+}
+#btn8:hover{
+	background-color:rgb(216, 72, 216)
+}</string>
+            </property>
+            <property name="text">
+             <string>删除选中</string>
+            </property>
+           </widget>
+           <widget class="QPushButton" name="btn9">
+            <property name="geometry">
+             <rect>
+              <x>120</x>
+              <y>240</y>
+              <width>93</width>
+              <height>28</height>
+             </rect>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">#btn9{
+	background-color:rgb(209, 209, 209);
+	border:5px;
+	border-radius:6px
+}
+#btn9:hover{
+	background-color:rgb(143, 143, 143)
+}</string>
+            </property>
+            <property name="text">
+             <string>刷新列表</string>
+            </property>
+           </widget>
+          </widget>
+         </item>
+        </layout>
+       </item>
+      </layout>
+     </item>
+     <item>
+      <widget class="QGroupBox" name="groupBox">
+       <property name="minimumSize">
+        <size>
+         <width>787</width>
+         <height>95</height>
+        </size>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">#groupBox{
+	color:rgb(0, 170, 255)
+}</string>
+       </property>
+       <property name="title">
+        <string>识别控制区</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set>
+       </property>
+       <layout class="QHBoxLayout" name="horizontalLayout_5">
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayout_3" stretch="1,5,1">
+          <item>
+           <layout class="QHBoxLayout" name="horizontalLayout_2" stretch="0,0,0,0,0,0">
+            <item>
+             <widget class="QPushButton" name="btn1">
+              <property name="minimumSize">
+               <size>
+                <width>80</width>
+                <height>25</height>
+               </size>
+              </property>
+              <property name="styleSheet">
+               <string notr="true">#btn1{
+	background-color:rgb(170, 85, 255);
+	border:5px;
+	border-radius:6px
+}
+#btn1:hover{
+	background-color:rgb(121, 61, 182)
+}</string>
+              </property>
+              <property name="text">
+               <string>开启摄像头</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="btn2">
+              <property name="minimumSize">
+               <size>
+                <width>80</width>
+                <height>25</height>
+               </size>
+              </property>
+              <property name="styleSheet">
+               <string notr="true">#btn2{
+	background-color:rgb(255, 170, 0);
+	border:5px;
+	border-radius:6px
+}
+#btn2:hover{
+	background-color:rgb(200, 133, 0)
+}</string>
+              </property>
+              <property name="text">
+               <string>关闭摄像头</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="btn3">
+              <property name="minimumSize">
+               <size>
+                <width>80</width>
+                <height>25</height>
+               </size>
+              </property>
+              <property name="styleSheet">
+               <string notr="true">#btn3{
+	background-color:rgb(0, 255, 0);
+	border:5px;
+	border-radius:6px
+}
+#btn3:hover{
+	background-color:rgb(0, 180, 0)
+}</string>
+              </property>
+              <property name="text">
+               <string>开始识别</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="btn4">
+              <property name="minimumSize">
+               <size>
+                <width>80</width>
+                <height>25</height>
+               </size>
+              </property>
+              <property name="styleSheet">
+               <string notr="true">#btn4{
+	background-color:rgb(255, 0, 0);
+	border:5px;
+	border-radius:6px
+}
+#btn4:hover{
+	background-color:rgb(171, 0, 0)
+}</string>
+              </property>
+              <property name="text">
+               <string>停止识别</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="btn5">
+              <property name="minimumSize">
+               <size>
+                <width>80</width>
+                <height>25</height>
+               </size>
+              </property>
+              <property name="styleSheet">
+               <string notr="true">#btn5{
+	background-color:rgb(0, 85, 255);
+	border:5px;
+	border-radius:6px
+}
+#btn5:hover{
+	background-color:rgb(0, 0, 163)
+}</string>
+              </property>
+              <property name="text">
+               <string>截图保存</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <spacer name="horizontalSpacer">
+              <property name="orientation">
+               <enum>Qt::Horizontal</enum>
+              </property>
+              <property name="sizeHint" stdset="0">
+               <size>
+                <width>40</width>
+                <height>20</height>
+               </size>
+              </property>
+             </spacer>
+            </item>
+           </layout>
+          </item>
+          <item>
+           <spacer name="horizontalSpacer_2">
+            <property name="orientation">
+             <enum>Qt::Horizontal</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>114514</width>
+              <height>20</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item>
+           <layout class="QHBoxLayout" name="horizontalLayout">
+            <item>
+             <widget class="QLabel" name="label_2">
+              <property name="minimumSize">
+               <size>
+                <width>75</width>
+                <height>47</height>
+               </size>
+              </property>
+              <property name="text">
+               <string>相似度阈值</string>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignCenter</set>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QDoubleSpinBox" name="doubleSpinBox">
+              <property name="minimumSize">
+               <size>
+                <width>60</width>
+                <height>22</height>
+               </size>
+              </property>
+              <property name="decimals">
+               <number>2</number>
+              </property>
+              <property name="maximum">
+               <double>1.000000000000000</double>
+              </property>
+              <property name="singleStep">
+               <double>0.010000000000000</double>
+              </property>
+              <property name="value">
+               <double>0.600000000000000</double>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLabel" name="label_3">
+       <property name="text">
+        <string>实时识别中|检测到1张人脸|特征库:1人1条特征</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
